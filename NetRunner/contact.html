@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Individual Case Project</title>
+    <link rel="stylesheet" href="./stylesheet/contact.css">
+    <link rel="icon" type="image/x-icon" href="./images/icon1.png">
+    <script src="./javascript/object.js" defer></script>
+    <script src="./javascript/estimator.js"></script>
+    <script src="./javascript/contact.js" defer></script>
+</head>
+<header>
+    <div>
+        <img src="./images/logo.png" alt="Website Logo" id="logo">
+    </div>
+    
+    <div>
+        <nav>
+            <button class="cybr-btn" onclick="window.location.href = 'index.html';">
+            HOME<span aria-hidden></span>
+            <span aria-hidden class="cybr-btn__glitch">HOME</span>
+            </button>
+            <button class="cybr-btn" onclick="window.location.href = 'portfolio.html';">
+                PORTFOLIO<span aria-hidden></span>
+                <span aria-hidden class="cybr-btn__glitch">PORTFOLIO</span>
+            </button>
+            <button class="cybr-btn" onclick="window.location.href = 'about.html';">
+                ABOUT ME<span aria-hidden></span>
+                <span aria-hidden class="cybr-btn__glitch">ABOUT ME</span>
+            </button>
+            <button class="cybr-btn" onclick="window.location.href = 'contact.html';">
+                CONTACT ME<span aria-hidden></span>
+                <span aria-hidden class="cybr-btn__glitch">Contact ME</span>
+            </button>
+        </nav>
+    </div>
+</header>
+
+<body>
+    <div>   
+        <h1>Your vision, our wireframe—crafted for the digital edge.</h1>
+    </div>  
+<h2 class="tags">GET IN TOUCH</h2>
+
+<div class="container">
+<form id="contactForm">
+    <div id="form">
+        <div id="errorMessage"></div>
+        <input type="text" id="name" name="user_name" placeholder="NAME" required>
+        <input type="text" id="email" name="user_email" placeholder="EMAIL" required>
+        <input type="text" id="phone" name="user_phone" placeholder="PHONE NUMBER (optional)">
+        
+        <h3 class="interest">Select Your Interests:</h3>
+        <div class="selection">
+            <label class="selection">
+                <input type="checkbox" name="features" value="Responsive Upgrade">Responsive Upgrade
+            </label><br>
+            <label  class="selection">
+                <input type="checkbox" name="features" value="UI/UX Design">UI/UX Design
+            </label><br>
+            <label  class="selection">
+                <input type="checkbox" name="features" value="Website Refresh">Website Refresh
+            </label><br>
+            <label  class="selection">
+                <input type="checkbox" name="features" value="New Website Design">New Website Design
+            </label><br>
+        </div>
+        <div class="method">
+            <p class="perferred">Preferred Contact Method:</p>
+            <label id="contact_per">
+                <input type="radio" id="contact-email" name="contact_method" value="email" required>
+                Email
+            </label>
+            <label id="contact_per2">
+                <input type="radio" id="contact-phone" name="contact_method" value="phone" required>
+                Phone
+            </label>
+        </div>
+        
+        <textarea id="message" name="user_message" rows="5" placeholder="MESSAGE" required></textarea>
+        
+        <label id="contact_per">
+            <input type="checkbox" id="terms" name="terms" required>
+            I agree to the terms and conditions
+        </label>
+        
+        <button type="submit" class="cybr-btn">SUBMIT<span aria-hidden></span>
+        <span aria-hidden class="cybr-btn__glitch">SUBMIT</span>
+        </button>
+    </div>
+</form>
+<div id="formResult"></div>
+
+<div id="contact_result"></div>
+</div>
+    <br>
+    <h2 class="tags">PROJECT COST ESTIMATOR</h2>
+
+    
+    <form id="estimatorForm">
+        <div class="estimator">
+            <label class="service_option">
+                <input type="checkbox" name="service" value="200" data-label="UI/UX FIGMA DESIGN">
+                <span>UI/UX Design ($200)</span>
+            </label><br>
+            <label class="service_option">
+                <input type="checkbox" name="service" value="400" data-label="WEBSITE RESDESIGN">
+                <span>WebSite Redesign ($400)</span>
+            </label><br>
+            <label class="service_option">
+                <input type="checkbox" name="service" value="700" data-label="NEW WEBSITE DESIGN">
+                <span>New WebSite Design ($700)</span>
+            </label><br>
+            <label class="service_option">
+                <input type="checkbox" name="service" value="100" data-label="RESPONSIVE UPGRADE">
+                <span>Responsive Upgrade ($100)</span>
+            </label><br>
+
+            <button type="button" class="cybr-btn" onclick="calculateEstimate()">CALCULATE<span aria-hidden></span>
+            <span aria-hidden class="cybr-btn__glitch">CALCULATE</span>
+        </button>
+        </div>
+    </form>
+        <div id="result"></div>
+    
+ <footer>
+        <h2 class="tags">&copy 2025 NetrunnerDesign <button class="cybr-btn" onclick="window.location.href = 'contact.html';">
+                CONTACT ME<span aria-hidden></span>
+                <span aria-hidden class="cybr-btn__glitch">Contact ME</span>
+            </button></h2>
+        
+    </footer>
+</body>
+</html>

@@ -1,0 +1,535 @@
+*{
+  background-color: black;
+  color: white;
+  font-family: Cyber, sans-serif;
+  src: url("https://assets.codepen.io/605876/Blender-Pro-Bold.otf");
+  font-display: swap;
+}
+#logo{
+  height: 5vh;
+  width: 22vh;
+}
+header{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 5vh;
+}
+h1{
+  text-align: center;
+  height: 20vh;
+  text-wrap: wrap;
+  align-content: center;
+  font-size: 6vh;
+}
+.tags{
+  color: #00DEFF;
+  text-align: center;
+  font-size: xx-large;
+}
+form{
+  display: flex; 
+  flex-flow: column;
+  border: 5px solid #00DEFF;
+  text-shadow: 0 0 10px black;
+  border-radius: 20px 30px 20px 30px;
+  height: auto;
+  width: 45%;
+  font-size: 1.5rem;
+  margin: 0 auto;
+  padding: 10px 20px;
+  background-image: url(../images/cyber_background.png);
+  padding-top: 100px;
+  image-rendering: crisp-edges;
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;  
+  margin-bottom: 20px;
+}
+#form{
+  display: flex;
+  flex-direction: column;
+  justify-self: space-between;
+  align-self: space-around;
+  background: transparent;
+  border: none;
+  outline: none;
+  margin-top: -80px;
+}
+button{
+  width: auto;
+}
+option{
+  color: #00DEFF;
+  background-color: rgb(46, 42, 42);
+}
+input[type="text"]{
+  width: 95%;
+  background-color: rgba(0, 0, 0, 0);
+  
+}
+.service{
+  margin: 0 auto;
+  justify-content: center;
+  background: transparent;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bolder;
+  font-style: italic;
+}
+#service{
+  justify-content: center;
+  background: transparent;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bolder;
+  font-style: italic;
+}
+.method{
+  background: transparent;
+  text-align: center;
+}
+.perferred{
+  background: transparent;
+  font-size: larger;
+  margin: 0;
+}
+#contact_per{
+  background: transparent;
+  font-size: larger;
+  text-align: center;
+  margin: 0;
+}
+#contact_per2{
+  background: transparent;
+  font-size: larger;
+  text-align: center;
+  margin: 0;
+}
+#errorMessage{
+  font-size: larger;
+  background: black;
+  text-align: center;
+  text-shadow: none;
+}
+.interest{
+  background: transparent;
+  text-align: center;
+}
+.selection{
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  margin: 0;
+  padding-bottom: 10px;
+  text-wrap: wrap;
+}
+#formResult {
+  display: none;  
+  padding: 20px;
+  font-size: 1.5em;
+  width: 40%;
+  margin: 20px auto;  
+  border: 4px solid #00DEFF;  
+  border-radius: 15px;
+  box-shadow: 0 0 15px #00DEFF;  
+  text-shadow: 0 0 10px black;
+  text-align: center;
+  background-image: url(../images/cyberpunk_background.png);
+  image-rendering: crisp-edges;
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat; 
+}
+#formResult h3 {
+  color: white;
+  font-size: 1.5em;
+  background: transparent;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px black;
+  margin-top: -20px;
+}
+
+#formResult strong {
+  color: white;
+  background: transparent;
+  text-shadow: 0 0 10px black;
+
+}
+#formResult.success {
+  display: block;  
+  color: white;
+  background-color: rgba(0, 222, 255, 0.1);  
+}
+#formResult.error {
+  display: block;  
+  color: white;
+  background-color: rgba(255, 0, 0, 0.1);  
+  border-color: #ff0000; 
+  box-shadow: 0 0 15px #ff0000;  
+}
+#formResult p {
+  margin: 0;  
+  color: white;  
+  background: transparent;  
+}
+
+#formResult.error p {
+  color: white;  
+}
+.estimator {
+  margin: 50px auto;
+  padding: 20px;
+  width: 70%;
+  margin-top: -40px;
+}
+em{
+  background: transparent;
+  font-style: italic;
+}
+.service-option {
+  display: flex;
+  align-items: center;
+  margin: 10px auto;
+  font-size: 1.2em;
+  cursor: pointer;
+  color: white;
+}
+
+.service-option input[type="checkbox"] {
+  accent-color: #00DEFF;
+  margin-right: 10px;
+  transform: scale(1.3);
+}
+
+#result {
+  margin-top: 50px;
+  padding: 20px;
+  font-size: 1.5em;
+  width: 40%;
+  justify-self: center;
+  border: 4px solid #00DEFF;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #00DEFF;
+  text-shadow: 0 0 10px black;
+  display: none;
+  text-align: center;
+  background-image: url(../images/cyberpunk_background.png);
+  padding-top: 90px;
+  image-rendering: crisp-edges;
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat; 
+}
+
+#result h3 {
+  color: #00DEFF;
+  font-size: 1.5em;
+  background: transparent;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px black;
+  margin-top: -20px;
+}
+
+#result strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 1.5em;
+  color: white;
+  background: transparent;
+  text-align: end;
+  text-shadow: 0 0 10px black;
+
+}
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  background: transparent;
+  border: 2px solid #00DEFF;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px 0;
+  color: #fff;
+  font-size: 1em;
+  outline: none;
+  box-shadow: 0 0 10px #00DEFF;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bolder;
+  font-style: italic;
+}
+#estimatorForm {
+  display: flex;
+  flex-direction: column;
+  border: 5px solid #00DEFF;
+  border-radius: 20px 30px 20px 30px;
+  width: 40%;
+  height: 350px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+#estimatorForm label {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  font-size: 1.5rem;
+  color: white;
+  font-weight: bold;
+  font-style: italic;
+  background: transparent;
+  border-radius: 10px;
+  font-weight: bolder;
+}
+
+#estimatorForm input[type="checkbox"] {
+  margin-right: 10px;
+  transform: scale(1.4);
+  accent-color: #00DEFF;
+  background: transparent;
+  cursor: pointer;
+}
+
+#estimatorForm span {
+  background: transparent;
+  font-weight: bold;
+  margin-left: auto; 
+  font-size: 1.2em;      
+}
+
+.service-option span {
+  background: transparent;
+  color: white;
+  text-shadow: 0 0 5px #00DEFF;
+}
+
+.estimator {
+  height: auto;
+  font-size: 1.5em;      
+  text-align: center;
+  background: transparent;
+  padding: 10px 20px;
+}
+
+.service-option input[type="checkbox"] {
+  transform: scale(1.6); 
+  accent-color: #00DEFF; 
+  background: transparent;
+  border: 2px solid #00DEFF;
+  cursor: pointer;
+}
+
+/*Cyberpunk theme nav bar*/
+@font-face {
+  font-family: Cyber;
+  src: url("https://assets.codepen.io/605876/Blender-Pro-Bold.otf");
+  font-display: swap;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  width: 550px;
+}
+button:active{
+  color: #00DEFF;
+}
+
+.cybr-btn {
+    cursor: pointer;
+  --primary-hue: 39;
+  --primary: hsl(
+    var(--primary-hue),
+    0%,
+    calc(var(--primary-lightness, 50) * 1%)
+  );
+  --primary-lightness: 2;
+  --color: hsl(0, 0%, 100%);
+  --font-size: 24px;
+  --label-size: 12px;
+  --shadow-secondary-hue: 143;
+  --shadow-secondary: hsl(var(--shadow-primary-hue), 100%, 47%);
+  --shadow-primary-hue: 277;
+  --shadow-primary: hsl(var(--shadow-secondary-hue), 100%, 50%);
+  --border: 0px;
+  --shimmy-distance: 10;
+  --clip-one: polygon(
+    0 2%,
+    100% 2%,
+    100% 95%,
+    95% 95%,
+    95% 90%,
+    85% 90%,
+    85% 95%,
+    8% 95%,
+    0 70%
+  );
+  --clip-two: polygon(
+    0 78%,
+    100% 78%,
+    100% 100%,
+    95% 100%,
+    95% 90%,
+    85% 90%,
+    85% 100%,
+    8% 100%,
+    0 78%
+  );
+  --clip-three: polygon(
+    0 44%,
+    100% 44%,
+    100% 54%,
+    95% 54%,
+    95% 54%,
+    85% 54%,
+    85% 54%,
+    8% 54%,
+    0 54%
+  );
+  --clip-four: polygon(
+    0 0,
+    100% 0,
+    100% 0,
+    95% 0,
+    95% 0,
+    85% 0,
+    85% 0,
+    8% 0,
+    0 0
+  );
+  --clip-five: polygon(
+    0 0,
+    100% 0,
+    100% 0,
+    95% 0,
+    95% 0,
+    85% 0,
+    85% 0,
+    8% 0,
+    0 0
+  );
+  font-family: "Cyber", sans-serif;
+  color: var(--color);
+  background: transparent;
+  text-transform: uppercase;
+  font-size: var(--font-size);
+  outline: transparent;
+  letter-spacing: 2px;
+  position: relative;
+  font-weight: 700;
+  border: 0;
+  height: 25px;
+  line-height: 30px;
+  padding: 0px 10px 0px 10px;
+}
+
+.cybr-btn:after,
+.cybr-btn:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  clip-path: var(--clip);
+  z-index: -1;
+}
+
+.cybr-btn:before {
+  background: var(--shadow-primary);
+  transform: translate(var(--border), 0);
+}
+
+.cybr-btn:after {
+  background: var(--primary);
+}
+
+.cybr-btn__tag {
+  position: absolute;
+  padding: 1px 4px;
+  letter-spacing: 1px;
+  line-height: 1;
+  bottom: -5%;
+  right: 5%;
+  color: hsl(0, 0%, 0%);
+  font-size: var(--label-size);
+}
+
+.cybr-btn__glitch {
+  position: absolute;
+  top: calc(var(--border) * -1);
+  left: calc(var(--border) * -1);
+  right: calc(var(--border) * -1);
+  bottom: calc(var(--border) * -1);
+  background: var(--shadow-primary);
+  text-shadow: 2px 2px var(--shadow-primary), -2px -2px var(--shadow-secondary);
+  clip-path: var(--clip);
+  animation: glitch 2s infinite;
+  display: none;
+  width: auto;
+}
+
+.cybr-btn:hover .cybr-btn__glitch {
+  display: block;
+}
+
+
+.cybr-btn__glitch:before {
+  content: "";
+  position: absolute;
+  top: calc(var(--border) * 1);
+  right: calc(var(--border) * 1);
+  bottom: calc(var(--border) * 1);
+  left: calc(var(--border) * 1);
+  clip-path: var(--clip);
+  background: var(--primary);
+  z-index: -1;
+}
+.cybr-btn{
+  font-size: 1.5rem;
+}
+
+@keyframes glitch {
+  0% {
+    clip-path: var(--clip-one);
+  }
+  2%,
+  8% {
+    clip-path: var(--clip-two);
+    transform: translate(calc(var(--shimmy-distance) * -1%), 0);
+  }
+  6% {
+    clip-path: var(--clip-two);
+    transform: translate(calc(var(--shimmy-distance) * 1%), 0);
+  }
+  9% {
+    clip-path: var(--clip-two);
+    transform: translate(0, 0);
+  }
+  10% {
+    clip-path: var(--clip-three);
+    transform: translate(calc(var(--shimmy-distance) * 1%), 0);
+  }
+  13% {
+    clip-path: var(--clip-three);
+    transform: translate(0, 0);
+  }
+
+  14%,
+  21% {
+    clip-path: var(--clip-four);
+    transform: translate(calc(var(--shimmy-distance) * 1%), 0);
+  }
+  
+  31%,
+  61%,
+  100% {
+    clip-path: var(--clip-four);
+  }
+}

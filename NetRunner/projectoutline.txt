@@ -1,0 +1,10 @@
+Topic: Web developer Freelance Business
+Pages:
+1. Homepage
+    - introduction to business, experince with programs, rates to new web designs. contact directly on first page with clickable email.
+2. Contact page
+    - this contact page will be more thorugh will include a form that sends an email direclty will include(name, date, email, infomation about webpage, and have an option to pick a rate option there interested in) 
+3. About Me 
+    - will include a little about my background, goals, hobbies. 
+4. Portfolio
+    - simliar to my main portfolio it will have previous work i've done in the past also links to my discord and linkedin profile 
